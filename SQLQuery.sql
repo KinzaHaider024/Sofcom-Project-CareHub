@@ -1,0 +1,4 @@
+SELECT*FROM Users;
+SELECT*FROM Appointments;
+SELECT*FROM Doctors;
+SELECT*FROM Patients;
